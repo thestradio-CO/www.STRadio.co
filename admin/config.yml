@@ -2,7 +2,7 @@ backend:
   name: github
   repo: thestradio-CO/www.STRadio.co
   branch: main
-  base_url: https://sveltia-cms-auth.pages.dev
+  base_url: https://api.netlify.com
 
 media_folder: "imagenes"
 public_folder: "/imagenes"
